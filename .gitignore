@@ -1,0 +1,19 @@
+# Gradle / Android
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+
+# Sorties
+*.apk.idsig
+*.aab
+*.hprof
+*.log
+tmp/
+
+# OS
+.DS_Store
+Thumbs.db

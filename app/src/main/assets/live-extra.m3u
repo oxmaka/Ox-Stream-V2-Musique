@@ -1,0 +1,47 @@
+#EXTM3U
+#EXTINF:-1 tvg-country="EE" tvg-logo="https://vantage-resources.lulzy.eu/previews/vmusic_stream.jpg" group-title="Music",Vantage Music TV
+https://hls.lulzy.eu/vmusic_720/index.m3u8
+#EXTINF:-1 tvg-country="EE" tvg-logo="https://vantage-resources.lulzy.eu/previews/vdance_stream.jpg" group-title="Music",Vantage Dance TV
+https://hls.lulzy.eu/vdance_720/index.m3u8
+#EXTINF:-1 tvg-country="EE" tvg-logo="https://vantage-resources.lulzy.eu/previews/vrock_stream.jpg" group-title="Music",Vantage Rock TV
+https://hls.lulzy.eu/vrock_720/index.m3u8
+#EXTINF:-1 tvg-country="EE" tvg-logo="https://vantage-resources.lulzy.eu/previews/vclassic_stream.jpg" group-title="Music",Vantage Classic TV
+https://hls.lulzy.eu/vclassic_720/index.m3u8
+#EXTINF:-1 tvg-country="TR" tvg-logo="https://www.numberone.com.tr/wp-content/uploads/2021/10/yeni-logonr1.png" group-title="Music",NR1 Rap TV
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e19877b340.smil/playlist.m3u8
+#EXTINF:-1 tvg-country="ZZ" tvg-logo="" group-title="Music",Fashion One TV
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e2ee690051.smil/playlist.m3u8
+#EXTINF:-1 tvg-country="CH" tvg-logo="https://tvm3.ch/data/files/logo-tvm3/big3.png" group-title="Music",TVM3
+https://edge12.vedge.infomaniak.com/livecast/ik:tvm3/manifest.m3u8
+#EXTINF:-1 tvg-country="FR" tvg-logo="https://generations.fr/media/option/logo-generations-50770.png" group-title="Music",Generations TV
+https://edge17.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8
+#EXTINF:-1 tvg-country="BR" tvg-logo="https://veja.abril.com.br/wp-content/themes/abril-veja/inc/images/logo-header.gif" group-title="News",Veja+
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/e0df8853124a4c109bf239f7981210fc/playlist.m3u8
+#EXTINF:-1 tvg-country="BR" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/RecordNew.webp" group-title="News",Record News
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=5431
+#EXTINF:-1 tvg-country="BR" tvg-logo="https://i.imgur.com/3V3GMDh.png" group-title="Sport",XSports
+https://pb-r54iiecsw1gj5.akamaized.net/XSports.m3u8
+#EXTINF:-1 tvg-country="BR" tvg-logo="https://i.imgur.com/o6c9F5J.png" group-title="Sport",SportyNet
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/fe87ffbfed544016861c529f5324cfb4/playlist.m3u8
+#EXTINF:-1 tvg-country="FR" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/bd356b80-79d9-46ff-9674-e69aaf10022f-width200-quality90.jpeg" group-title="Jeunesse",Car City Adventures
+https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/b6397b24-18b0-49c2-80bf-0333ae568e37/5.m3u8
+#EXTINF:-1 tvg-country="FR" tvg-logo="https://i.imgur.com/090tCQ5.png" group-title="Locales et régionales",Alpe d’Huez TV
+https://edge.vedge.infomaniak.com/livecast/ik:adhtv/chunklist.m3u8
+#EXTINF:-1 tvg-country="FR" tvg-logo="https://i.imgur.com/NgBrDMe.png" group-title="Musique",Generations TV
+https://edge.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8
+#EXTINF:-1 tvg-country="FR" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/da1d097d-5c12-4fda-ab2e-db4119c17087-width200-quality90.jpeg" group-title="Sport",WPT
+https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/15d59f2f-80da-4448-9bce-775cc9f470f7/1.m3u8
+#EXTINF:-1 tvg-country="FR" tvg-logo="" group-title="Cinéma",Ciné Nanar
+https://zylo-cinenanar-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-zylo-cinenanar-rakuten/CDN/master.m3u8
+#EXTINF:-1 tvg-country="FR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-j-fr.png" group-title="Jeunesse",Canal J
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b
+#EXTINF:-1 tvg-country="FR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/cine-plus-classic-fr.png" group-title="Cinéma",Ciné+ Classic
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
+#EXTINF:-1 tvg-country="PL" tvg-logo="" group-title="Divertissement",Polsat Games
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F426276697
+#EXTINF:-1 tvg-country="FR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-fr.png" group-title="Généralistes",Canal+
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4177424223ffc540a587de
+#EXTINF:-1 tvg-country="FR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/comedie-plus-fr.png" group-title="Divertissement",Comédie+
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1928514641c723cfdf588b
+#EXTINF:-1 tvg-country="FR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/disney-channel-fr.png" group-title="Jeunesse",Disney Channel
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5

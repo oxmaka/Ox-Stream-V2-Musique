@@ -1,0 +1,41 @@
+#EXTM3U
+#EXTINF:-1 tvg-country="FR" group-title="Voyages",RMC MECANIC
+https://d31lyfwi8gzfyr.cloudfront.net/m2/media.m3u8
+#EXTINF:-1 tvg-country="FR" group-title="Voyages",RMC J'irai dormir chez vous
+https://dltlq2xit8olv.cloudfront.net/m2/media.m3u8
+#EXTINF:-1 tvg-country="FR" group-title="Information",RMC TALK INFO
+https://d75bm5ggq4k1o.cloudfront.net/m2/media.m3u8
+#EXTINF:-1 tvg-country="FR" group-title="Divertissement",RMC Wow
+https://d225rs9gbjxb5j.cloudfront.net/m2/media.m3u8
+#EXTINF:-1 tvg-country="FR" group-title="Documentaires",RMC Mystère
+https://d2mey07nrym09f.cloudfront.net/m2/media.m3u8
+#EXTINF:-1 tvg-country="FR" group-title="Documentaires",RMC Alerte Secours
+https://d18py9aevgxe9g.cloudfront.net/m2/media.m3u8
+#EXTINF:-1 tvg-country="CH" group-title="Information",RTS Info
+https://rtsinfo-d.akamaized.net/out/v1/lsvs/rts-info/cmaf/hls-master.m3u8
+#EXTINF:-1 tvg-country="CH" group-title="Divertissement",Carac 1
+https://edge16.vedge.infomaniak.com/livecast/ik:rougetv/manifest.m3u8
+#EXTINF:-1 tvg-country="CH" group-title="Divertissement",Carac 2
+https://edge16.vedge.infomaniak.com/livecast/ik:onefmmd/manifest.m3u8
+#EXTINF:-1 tvg-country="CH" group-title="Divertissement",Carac 3
+https://edge16.vedge.infomaniak.com/livecast/ik:lfmmd/manifest.m3u8
+#EXTINF:-1 tvg-country="CH" group-title="Divertissement",Carac 4
+https://edge16.vedge.infomaniak.com/livecast/ik:compack_media_1/manifest.m3u8
+#EXTINF:-1 tvg-country="CH" group-title="Divertissement",Carac 5
+https://edge16.vedge.infomaniak.com/livecast/ik:carac5/manifest.m3u8
+#EXTINF:-1 tvg-country="FR" group-title="Cinéma",SONY ONE HITS ACTION
+https://dd6az0r1wepel.cloudfront.net/playlist_8.m3u8
+#EXTINF:-1 tvg-country="FR" group-title="Cinéma",SONY ONE HITS COMEDIE
+https://d2l5napl5s3syz.cloudfront.net/playlist_7.m3u8
+#EXTINF:-1 tvg-country="FR" group-title="Cinéma",SONY ONE FAVORIS
+https://dr2dijoy5elsh.cloudfront.net/playlist_6.m3u8
+#EXTINF:-1 tvg-country="FR" group-title="Séries",Blacklist
+https://d1xs120m32g03a.cloudfront.net/playlist_7.m3u8
+#EXTINF:-1 tvg-country="FR" group-title="Musique",TRACE URBAN
+https://amg01131-tracetv-amg01131c1-rakuten-us-1081.playouts.now.amagi.tv/playlist/amg01131-tracetvfast-traceurban-rakutenus/playlist.m3u8
+#EXTINF:-1 tvg-country="FR" group-title="Information",France 24 English
+https://amg00106-amg00106c1-rakuten-uk-4654.playouts.now.amagi.tv/playlist/amg00106-france24fast-france24-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-country="FR" group-title="Documentaires",France TV Docs
+https://tvradiozap.eu/974
+#EXTINF:-1 tvg-country="FR" group-title="Séries",France TV Séries
+https://tvradiozap.eu/956

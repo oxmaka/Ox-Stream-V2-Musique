@@ -1,0 +1,25 @@
+// Résolution séparée afin de conserver la compilation Android hors connexion.
+repositories {
+ mavenCentral { metadataSources { mavenPom(); artifact(); ignoreGradleMetadataRedirection() } }
+}
+configurations { moon }
+dependencies {
+ moon('io.github.darkryh.moongetter:moongetter-uqload-jvm:2.0.0-beta02') { transitive=false }
+ moon('io.github.darkryh.moongetter:moongetter-jsunpacker-jvm:2.0.0-beta02') { transitive=false }
+ moon 'io.ktor:ktor-http-jvm:3.6.0'
+}
+tasks.register('prepareOx') {
+ doLast {
+   def dir=file('libs'); dir.mkdirs()
+   configurations.moon.files.sort().each { f ->
+     println f.name
+     if (f.name.startsWith("moongetter-uqload-jvm-")) {
+       ant.zip(destfile:new File(dir,'moongetter-uqload-parser-2.0.0-beta02.jar')) {
+         zipfileset(src:f,includes:'com/ead/lib/moongetter/uqload/UqloadPayload*.class')
+       }
+     } else if(!f.name.startsWith('annotations-')&&!f.name.startsWith('kotlin-stdlib')) {
+       copy { from f; into dir }
+     }
+   }
+ }
+}

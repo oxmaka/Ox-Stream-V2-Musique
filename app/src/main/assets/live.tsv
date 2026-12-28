@@ -1,0 +1,28 @@
+sch	FR	schumijo IPTV	https://raw.githubusercontent.com/schumijo/iptv/main/fr.m3u8
+para	FR	ParaTV France	https://raw.githubusercontent.com/paradise-91/paratv/main/playlists/paratv/group/france/france.m3u
+orgraw	FR	IPTV-org France	https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr.m3u
+fr	FR	ZeroxarZ IPTV France	https://raw.githubusercontent.com/ZeroxarZ/iptv-fr/main/playlist_fr.m3u8
+world	ZZ	IPTV-org	https://iptv-org.github.io/iptv/index.m3u
+free	ZZ	Free-TV	https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8
+nex	ZZ	Nexonic IPTV	https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u
+streamline	ZZ	Doubo Public Channel Directory • CC BY 4.0	https://raw.githubusercontent.com/streamline-iptv/iptv-playlists/dist/index.m3u
+es	ZZ	Teleonline	https://teleonline.github.io/listas/tv.m3u8
+sp	ES	IPTV Lista Libre	https://raw.githubusercontent.com/IamJony/IPTVListaLibre/main/es_canales.m3u
+it	IT	OpenIPTVItaly	https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/main/OpenIPTVItaly.m3u
+tundrak	IT	IPTV Italia	https://raw.githubusercontent.com/Tundrak/IPTV-Italia/main/iptvita.m3u
+kodi	ZZ	Kodinerds IPTV	https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/iptv/clean/clean_tv.m3u
+de	DE	German TV	https://raw.githubusercontent.com/josxha/german-tv-m3u/main/german-tv.m3u
+lat	ZZ	Alplox	https://raw.githubusercontent.com/Alplox/json-teles/main/channels.m3u
+mx	MX	IPTV México	https://raw.githubusercontent.com/CharlieII/IPTV_mexico/main/lista.m3u
+uk	GB	IPTV-org Royaume-Uni	https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uk.m3u
+cast	ZZ	FreeCastHub	https://raw.githubusercontent.com/freecasthub/public-iptv/main/playlist.m3u
+plutofr	FR	Pluto TV France · BuddyChewChew	https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_fr.m3u
+lgfr	FR	LG Channels France · Apsattv	https://www.apsattv.com/frlg.m3u
+parahd	ZZ	ParaTV · haute définition	https://raw.githubusercontent.com/Paradise-91/ParaTV/main/playlists/paratv/main/paratv-highest.m3u
+parafull	ZZ	ParaTV · toutes les éditions	https://raw.githubusercontent.com/Paradise-91/ParaTV/main/playlists/paratv/main/paratv.m3u
+inspire	ZZ	Inspiration Free TV	https://raw.githubusercontent.com/iprtl/R/master/InspirationFreeTv.m3u
+velkara	FR	Velkara · TV francophone	https://data.velkara.net/data.m3u
+samsfr	FR	Samsung TV Plus France · BuddyChewChew	https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_fr.m3u
+plutogl	ZZ	Pluto TV · Monde · BuddyChewChew	https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_all.m3u
+samsgl	ZZ	Samsung TV Plus · Monde · BuddyChewChew	https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_all.m3u
+rokugl	US	The Roku Channel · BuddyChewChew	https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/roku_all.m3u
