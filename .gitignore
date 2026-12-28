@@ -17,3 +17,6 @@ tmp/
 # OS
 .DS_Store
 Thumbs.db
+
+# APK (distribué via les releases)
+*.apk
